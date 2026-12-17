@@ -1,0 +1,7 @@
+name: agent-topics
+version: 1.0.0
+description: "Import topic notes with /agentcontext: overview.md and the newest five devlog entries ride the next prompt without starting a turn."
+author: Agent Context contributors
+requires_hermes: ">=1.0"
+provides_hooks:
+  - pre_llm_call
