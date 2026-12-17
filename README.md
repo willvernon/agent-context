@@ -1,6 +1,6 @@
 # Agent Context
 
-Load small, topic-specific notes into an agent only when you need them, then log what changed when you finish. There is also a write up about my thoughts on how to use agent context from all my experiences and research on the topic which is [Guide to Agent Context.md](Guide%20to%20Agent%20Context.md).
+Load small, topic-specific context into an agent only when you need them with /agentcontext [topic], then use the /wrap command to log what changed when you finish. There is also a write up about my thoughts on how to use agent context from all my experiences and research on the topic which is [Guide to Agent Context.md](Guide%20to%20Agent%20Context.md).
 
 ## Why
 
@@ -76,7 +76,7 @@ Prompt-command and skill installations also substitute the chosen absolute paths
 
 ## Harness notes
 
-- Hermes, Claude Code, and Grok Build already have a built-in `/context`; their import commands are `/agentcontext`, `/topic`, and `/topic` respectively.
+- Hermes, Claude Code, and Grok Build already have a built-in `/context`; their import commands are `/agentcontext`, and `/topic` respectively.
 - Codex uses skills and the `/skills` picker. Its old custom prompts in `~/.codex/prompts` are deprecated.
 - Native plugins attach context without starting a turn. `/wrap` asks the agent to write the logs.
 - See `harnesses/<name>/README.md` for exact backup, install, placeholder, reload, and verification steps.
